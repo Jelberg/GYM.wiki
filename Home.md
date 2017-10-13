@@ -2,7 +2,8 @@
 # GIMNASIO 
 ***
 *Es un sistema para la gestion operativa de un gimnasio y la interaccion con sus usuarios. El sistema se basa en una aplicacion movil hibrida a ser utilizada por los clientes del gimnasio y un sistema de backoffice con sus respectivos componentes de integracion y almacenamiento de los datos*
- 
+
+El siguiente apartado mostraran los equipos de trabajo de este proyecto 
 |Grupo|Integrantes|Modulo asignado entrega 2|Modulo asignado entrega 3|
 |------|----------|-------------------------|-------------------------|
 |1|Juan Zozaya, Francisco Gonzales|1 y 2 (Backend)|X|
