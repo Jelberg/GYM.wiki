@@ -1,4 +1,4 @@
-*El siguiente apartado mostraran los equipos de trabajo de este proyecto* 
+## 2da Entrega
 
 |Grupo|Integrantes|Modulo asignado entrega 2|
 |------|----------|-------------------------|
@@ -9,6 +9,8 @@
 |5|Marvian Montoya, Gilbert Gomez, Simon Esperanza|4 (Frontend)|
 |6|Jessica Elberg, Leonardo Azocar, Mario Ali|5 (Frontend)|
 |7|Daniel Goncalvez, Luis Liguori, Enrique Vilagut|6 (Frontend)|
+
+## 3era Entrega
 
 |Grupo|Nombre|Modulo asignado entrega 3|Casos de uso|
 |-----|-------|------------------------|------------|
