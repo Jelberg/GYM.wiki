@@ -12,7 +12,7 @@
 
 ## 3era Entrega
 
-|Grupo|Nombre|Modulo asignad|Casos de uso|
+|Grupo|Nombre|Modulo asignado|Casos de uso|
 |-----|-------|------------------------|------------|
 |1||||
 |1||||
