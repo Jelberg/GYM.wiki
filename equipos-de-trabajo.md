@@ -1,6 +1,6 @@
 ## 2da Entrega
 
-|Grupo|Integrantes|Modulo asignado entrega 2|
+|Grupo|Integrantes|Modulo asignado|
 |------|----------|-------------------------|
 |1|Juan Zozaya, Francisco Gonzales|1 y 2 (Backend)|
 |2|Yesimar Hernandez, Jorge Pinto, Laura Quiñones|3 y 4 (Backend)|
@@ -12,7 +12,7 @@
 
 ## 3era Entrega
 
-|Grupo|Nombre|Modulo asignado entrega 3|Casos de uso|
+|Grupo|Nombre|Modulo asignad|Casos de uso|
 |-----|-------|------------------------|------------|
 |1||||
 |1||||
