@@ -1,4 +1,4 @@
-# Fé de erratas
+# Glosario
 ***
 * BE : BackEnd.
 * CU : Casos de uso.
