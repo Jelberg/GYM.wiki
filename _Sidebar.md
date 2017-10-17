@@ -7,7 +7,7 @@
 
 ## Documento ERS
 
-* Casos de Uso
+* [Casos de Uso](https://github.com/Jelberg/GYM/wiki/casos-de-uso)
 * [Diagrama de casos de uso](https://github.com/Jelberg/GYM/wiki/diagrama-de-casos-de-uso)
 * Modelo Entidad-Relación
 * Modelo de Dominio
