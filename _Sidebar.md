@@ -7,4 +7,10 @@
 
 ## Documento ERS
 
+* Casos de Uso
+* Diagrama de casos de uso
+* Modelo Entidad-Relación
+* Modelo de Dominio
+* Diagrama de Clases
+
 ## Documento DAS
