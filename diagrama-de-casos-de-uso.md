@@ -1,6 +1,6 @@
 # Diagrama de Casos de Uso
 
-### Modulo 5
+### Modulo 5 - Reservacion de las clases y comentarios de las mismas
 * Caso de uso 1  (linkear al caso de uso correspondiente)
 * Caso de uso 2 
 
