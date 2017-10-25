@@ -86,3 +86,62 @@
 #### 4. Sub-variaciones
 #### 5. Planificacion 
 ***
+### Caso de Uso: Consultar Valoración
+### Código: CU_FOM05_04
+#### 1. Información Característica 
+
+**1.1. Precondiciones:**  
+>1.1.1. Conexión de red  
+1.1.2. Usuario debe estar registrado
+1.1.3. Iniciar Sesión
+
+**1.2. Condición final de éxito:**  
+>1.2.1. El sistema mostrará una lista con la valoración obtenida en cada una de las clases. 
+ 
+**1.3. Condición final de fallo:**  
+>1.3.1. No se pudo realizar la carga de la información relacionada a la valoración obtenida.
+  
+**1.4. Actor primario:**  
+> Usuario
+
+**1.5. Disparador:**  
+>1.5.1. El usuario selecciona la opción Valoración en el menú de clases
+
+#### 2. Escenario principal de éxito
+>2.1. El usuario selecciona la opción "Ver Valoración" en el menú de clases
+2.2. Se muestra la valoración obtenida en cada clase.
+#### 3. Extensiones 
+>3.1. El usuario selecciona la opción regresar.
+#### 4. Sub-variaciones
+#### 5. Planificación 
+***
+### Caso de Uso: Eliminar Valoración
+### Código: CU_FOM05_05
+#### 1. Informacion Caracteristica 
+
+**1.1. Precondiciones:**  
+>1.1.1. Conexion de red  
+1.1.2. Usuario debe estar registrado
+1.1.3. Iniciar Sesión
+1.1.4. El usuario debe tener valoraciones
+
+**1.2. Condición final de éxito:**  
+>1.2.1. El usuario eliminará la valoración seleccionada.
+ 
+**1.3. Condición final de fallo:**  
+>1.3.1. El sistema no logra eliminar la valoración
+  
+**1.4. Actor primario:**  
+> Usuario
+
+**1.5. Disparador:**  
+>1.5.1. El usuario selecciona la opción Eliminar Valoración
+
+#### 2. Escenario principal de éxito
+>2.1. Se muestra la lista de valoraciones del usuario
+2.2. El usuario selecciona la valoración a eliminar
+2.3. Se elimina la valoración seleccionada del sistema
+#### 3. Extensiones 
+#### 4. Sub-variaciones
+#### 5. Planificación 
+***
