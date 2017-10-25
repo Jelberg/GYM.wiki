@@ -20,8 +20,8 @@
 **1.5. Disparador:**  
 1.5.1. El usuario solicite consulta de clases disponibles  
 
-#### 2. Escenario principale de exito 
-2.1. Usuario solicita consulta a la lista de clases disponibles
+#### 2. Escenario principale de exito
+2.1. Usuario solicite consultar las clases disponibles  
 2.2. Se muestra la lista de las clases 
 #### 3. Extensiones 
 #### 4. Sub-variaciones
