@@ -7,7 +7,7 @@
 * [Glosario](https://github.com/Jelberg/GYM/wiki/glosario)
 
 ## Documento ERS
-* Requerimientos funcionles y no funcionales
+* [Requerimientos funcionles y no funcionales](https://github.com/Jelberg/GYM/wiki/requerimientos)
 * [Casos de Uso](https://github.com/Jelberg/GYM/wiki/casos-de-uso)
 * [Diagrama de casos de uso](https://github.com/Jelberg/GYM/wiki/diagrama-de-casos-de-uso)
 * Modelo Entidad-Relación
