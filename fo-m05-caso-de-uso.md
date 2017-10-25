@@ -5,7 +5,7 @@
 #### 1. Informacion Caracteristica 
 
 **1.1. Precondiciones:**  
-1.1.1. Usuario debe estar registrado.  
+1.1.1. Usuario debe estar registrado.   
 1.1.2. Conexion de red  
 
 **1.2. Condicion final de exito:**  
