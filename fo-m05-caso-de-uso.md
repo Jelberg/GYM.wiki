@@ -92,8 +92,8 @@
 
 **1.1. Precondiciones:**  
 >1.1.1. Conexión de red  
-1.1.2. Usuario debe estar registrado 
-1.1.3. Iniciar Sesión
+1.1.2. Usuario debe estar registrado  
+1.1.3. Iniciar Sesión  
 
 **1.2. Condición final de éxito:**  
 >1.2.1. El sistema mostrará una lista con la valoración obtenida en cada una de las clases. 
