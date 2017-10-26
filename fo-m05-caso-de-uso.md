@@ -92,7 +92,7 @@
 
 **1.1. Precondiciones:**  
 >1.1.1. Conexión de red  
-1.1.2. Usuario debe estar registrado
+1.1.2. Usuario debe estar registrado 
 1.1.3. Iniciar Sesión
 
 **1.2. Condición final de éxito:**  
@@ -137,10 +137,10 @@
 **1.5. Disparador:**  
 >1.5.1. El usuario selecciona la opción Eliminar Valoración
 
-#### 2. Escenario principal de éxito
->2.1. Se muestra la lista de valoraciones del usuario  
-2.2. El usuario selecciona la valoración a eliminar 
-2.3. Se elimina la valoración seleccionada del sistema  
+#### 2. Escenario principal de éxito  
+>2.1. Se muestra la lista de valoraciones del usuario   
+2.2. El usuario selecciona la valoración a eliminar  
+2.3. Se elimina la valoración seleccionada del sistema    
 #### 3. Extensiones 
 #### 4. Sub-variaciones
 #### 5. Planificación 
