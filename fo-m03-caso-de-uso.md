@@ -155,9 +155,7 @@ El CU termina
 >1.5.1. Seleccionar la opción de modificar un ejercicio de la rutina.
 
 #### 2. Escenario principal de exito
->2.1. El sistema despliega la pantalla con las 
-
-rutinas creadas por el usuario.
+>2.1. El sistema despliega la pantalla con las rutinas creadas por el usuario.
 >2.2. El usuario selecciona la rutina.
 >2.3. El sistema despliega una pantalla con los ejercicios actuales de la rutina.
 >2.4. El usuario selecciona el ejercicio a modificar.
