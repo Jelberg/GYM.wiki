@@ -138,9 +138,9 @@ El CU termina
 #### 1. Informacion Caracteristica
 
 **1.1. Precondiciones:**
->1.1.1. Usuario haya iniciado sesión
->1.1.2. Tener una rutina creada
->1.1.3. El ejercicio esté añadido a la rutina
+>1.1.1. Usuario haya iniciado sesión.
+>1.1.2. Tener una rutina creada.
+>1.1.3. El ejercicio esté añadido a la rutina.
 
 **1.2. Condicion final de exito:**
 >1.2.1. Modificar un ejercicio de la rutina.
