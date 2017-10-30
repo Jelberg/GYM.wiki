@@ -7,6 +7,7 @@
 **1.1. Pre-condiciones:**  
 >1.1.1. Usuario debe estar registrado.   
 1.1.2. Conexión de red  
+1.2.3. Usuario debe loggearse en el sistema
 
 **1.2. Condición final de éxito:**  
 >1.2.1. Muestra la lista de clases disponibles. 
@@ -24,6 +25,7 @@
 >2.1. Usuario solicite consultar las clases disponibles  
 2.2. Se muestra la lista de las clases 
 #### 3. Extensiones 
+2.2. El usuario puede regresar a la pagina principal
 #### 4. Sub-variaciones
 #### 5. Planificación 
 ***
@@ -34,6 +36,7 @@
 **1.1. Pre-condiciones:**  
 >1.1.1. Usuario debe estar registrado.  
 1.1.2. Conexión de red  
+1.1.3. Usuario debe loggearse en sistema
 
 **1.2. Condición final de éxito:**  
 >1.2.1. Reserva exitosa de la clase.  
@@ -49,10 +52,10 @@
 
 #### 2. Escenario principal de éxito
 >2.1. Se muestra la lista de las clases disponibles  
-2.2. El Usuario selecciona la clase de su preferencia  
-2.3. Selecciona el horario e instructor de su preferencia  
-2.4. Se registra la reserva de la clase  
-#### 3. Extensiones 
+2.2. El Usuario selecciona la clase, horario e instructor de su preferencia  
+2.3. Se registra la reserva de la clase
+2.4. Se informa al usuario que la clase ha sido registrada  
+#### 3. Extensiones
 #### 4. Sub-variaciones
 #### 5. Planificación 
 ***
