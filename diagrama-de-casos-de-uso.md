@@ -9,7 +9,7 @@
 ### Modulo 3
 ### Modulo 4 
 ### Modulo 5 - *Reservacion de las clases y evaluacion a los instructores*
-* [Caso de Uso 5.1](https://ibb.co/h1c9t6)
+* [Caso de Uso 5.1](https://ibb.co/eBqui6)
 ### Modulo 6
 ### Modulo 7
 
