@@ -65,39 +65,7 @@
 
 #### 4. Sub-variaciones
 #### 5. Planificación 
-***
-### Caso de Uso: Eliminar Reserva
-### Código: CU_FOM05_03
-#### 1. Información Característica 
 
-**1.1. Pre-condiciones:**  
->1.1.1. Usuario debe estar registrado.  
-1.1.2. Conexión de red  
-1.1.3. Usuario debe haber iniciado sesión en el sistema  
-1.1.4. Deben existir reservas hechas por el usuario  
-
-**1.2. Condición final de éxito:**  
->1.2.1. Elimina la reserva del usuario  
- 
-**1.3. Condición final de fallo:**  
->1.3.1. La reserva no se elimina con éxito  
-  
-**1.4. Actor primario:**  
->Usuario
-
-**1.5. Disparador:**  
->1.5.1. El usuario solicita la eliminación de su reserva  
-
-#### 2. Escenario principal de éxito 
->2.1. Se consulta lista de reservas hechas 
-2.2. EL usuario selecciona la reserva a eliminar  
-2.3. Se elimina la reserva del sistema  
-
-#### 3. Extensiones 
->3.1. Hay una opción para ir a la reserva de clases 
-
-#### 4. Sub-variaciones
-#### 5. Planificación 
 ***
 ### Caso de Uso: Consultar Reserva
 ### Código: CU_FOM05_03
@@ -317,3 +285,35 @@
 #### 4. Sub-variaciones
 #### 5. Planificación 
 ***
+### Caso de Uso: Eliminar Reserva
+### Código: CU_FOM05_10
+#### 1. Información Característica 
+
+**1.1. Pre-condiciones:**  
+>1.1.1. Usuario debe estar registrado.  
+1.1.2. Conexión de red  
+1.1.3. Usuario debe haber iniciado sesión en el sistema  
+1.1.4. Deben existir reservas hechas por el usuario  
+
+**1.2. Condición final de éxito:**  
+>1.2.1. Elimina la reserva del usuario  
+ 
+**1.3. Condición final de fallo:**  
+>1.3.1. La reserva no se elimina con éxito  
+  
+**1.4. Actor primario:**  
+>Usuario
+
+**1.5. Disparador:**  
+>1.5.1. El usuario solicita la eliminación de su reserva  
+
+#### 2. Escenario principal de éxito 
+>2.1. Se consulta lista de reservas hechas 
+2.2. EL usuario selecciona la reserva a eliminar  
+2.3. Se elimina la reserva del sistema  
+
+#### 3. Extensiones 
+>3.1. Hay una opción para ir a la reserva de clases 
+
+#### 4. Sub-variaciones
+#### 5. Planificación 
