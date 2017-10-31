@@ -20,10 +20,10 @@
 > 
 
 #### 2. Escenario principal de éxito
->2.1. Se presiona el botón para empezar la creación.
->2.2. Se llena el formulario con los datos que se pidan. 
->2.3. Se le da al botón de crear. 
-El CU termina.
+* >2.1. Se presiona el botón para empezar la creación.
+* >2.2. Se llena el formulario con los datos que se pidan. 
+* >2.3. Se le da al botón de crear. 
+* El CU termina.
 #### 3. Extensiones 
 #### 4. Sub-variaciones
 #### 5. Planificación 
