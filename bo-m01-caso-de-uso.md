@@ -21,8 +21,8 @@
 
 #### 2. Escenario principal de éxito
 > Se presiona el botón para empezar la creación.
-Se llena el formulario con los datos que se pidan. 
-Se le da al botón de crear. 
+> Se llena el formulario con los datos que se pidan. 
+> Se le da al botón de crear. 
 #### 3. Extensiones 
 #### 4. Sub-variaciones
 #### 5. Planificación 
@@ -32,24 +32,26 @@ Se le da al botón de crear.
 #### 1. Información Característica 
 
 **1.1. Pre-condiciones:**  
->
+> el administrador debe estar conectado al back office.
+> debe existir al menos una maquina y/o equipo para ser modificado. 
 
 **1.2. Condición final de éxito:**  
->
+> se modificara algún atributo de la maquina y/o equipo.
  
 **1.3. Condición final de fallo:**  
-> 
+> se mostrara un error, que mencione en que fallo el administrador modificando el atributo.
   
 **1.4. Actor primario:**  
-> 
+> Administrador
 
 **1.5. Disparador:**  
 > 
 
 #### 2. Escenario principal de éxito
-> 
+> Se selecciona la maquina y/o equipo a modificar.
+> Se cambia el atributo deseado.
+> Se presiona el botón para guardar los cambios.  
 #### 3. Extensiones 
->
 #### 4. Sub-variaciones
 #### 5. Planificación 
 ***
@@ -58,24 +60,25 @@ Se le da al botón de crear.
 #### 1. Información Característica 
 
 **1.1. Pre-condiciones:**  
->
+> el administrador tiene que estar conectado al back office. 
+> debe existir al menos una maquina y/o equipo para ser eliminada. 
 
 **1.2. Condición final de éxito:**  
->
+> la maquina y/o equipo es eliminada. 
  
 **1.3. Condición final de fallo:**  
-> 
+> se presenta un error describiendo por que no se pudo eliminar la maquina y/o equipo. 
   
 **1.4. Actor primario:**  
-> 
+> Administrador
 
 **1.5. Disparador:**  
 > 
 
 #### 2. Escenario principal de éxito
-> 
+> Se selecciona la maquina y/o equipo a eliminar. 
+> Se presiona el botón para eliminar la maquina y/o equipo. 
 #### 3. Extensiones 
->
 #### 4. Sub-variaciones
 #### 5. Planificación 
 ***
