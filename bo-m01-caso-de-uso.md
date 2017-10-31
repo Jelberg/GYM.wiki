@@ -1,7 +1,7 @@
 ## Modulo 1.1: Gestión de maquinas y equipos en general del gimnasio.   
 *** 
 ### Caso de Uso: Crear
-### Código: CU_BOM1_1
+### Código: CU_BOM1_01
 #### 1. Información Característica 
 
 **1.1. Pre-condiciones:**  
@@ -27,7 +27,7 @@
 #### 5. Planificación 
 ***
 ### Caso de Uso: Modificar
-### Código: CU_BOM1_2
+### Código: CU_BOM1_02
 #### 1. Información Característica 
 
 **1.1. Pre-condiciones:**  
@@ -53,7 +53,7 @@
 #### 5. Planificación 
 ***
 ### Caso de Uso: Eliminar
-### Código: CU_BOM1_3
+### Código: CU_BOM1_03
 #### 1. Información Característica 
 
 **1.1. Pre-condiciones:**  
@@ -81,7 +81,7 @@
 ## Modulo 1.2: Gestión de ejercicios por maquinas y/o equipos.    
 *** 
 ### Caso de Uso: Crear
-### Código: CU_BOM1_4
+### Código: CU_BOM1_04
 #### 1. Información Característica 
 
 **1.1. Pre-condiciones:**  
@@ -107,7 +107,7 @@
 #### 5. Planificación 
 ***
 ### Caso de Uso: Modificar
-### Código: CU_BOM1_5
+### Código: CU_BOM1_05
 #### 1. Información Característica 
 
 **1.1. Pre-condiciones:**  
@@ -133,7 +133,7 @@
 #### 5. Planificación 
 ***
 ### Caso de Uso: Eliminar
-### Código: CU_BOM1_6
+### Código: CU_BOM1_06
 #### 1. Información Característica 
 
 **1.1. Pre-condiciones:**  
