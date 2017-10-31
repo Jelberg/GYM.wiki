@@ -26,8 +26,10 @@
 2.2. Se muestra la lista de las clases
  
 #### 3. Extensiones 
->3.1. Hay un botón que lleva a la reserva de clases  
-3.2. El usuario puede regresar a la pagina principal  
+>2.1. Usuario opciona botón para que se despliegue la lista 
+- Se muestra lista organizada por semana
+- Usuario puede realizar búsqueda por nombre de instructor y nombre de la clase 
+- El usuario puede regresar a la pagina principal  
 
 #### 4. Sub-variaciones
 #### 5. Planificación 
