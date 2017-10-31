@@ -8,7 +8,7 @@
 |4|Javier Cabrera, Minerva Gonzales, Leonardo Sotillo|3 (FrontOffice)|
 |5|Marvian Montoya, Gilbert Gomez, Simon Esperanza|4 (FrontOffice)|
 |6|Jessica Elberg, Leonardo Azocar, Mario Ali|5 (FrontOffice)|
-|7|Daniel Goncalvez, Luis Liguori, Enrique Vilagut|6 (FrontOffice)|
+|7|Daniel Goncalves, Luis Liguori, Enrique Vilagut|6 (FrontOffice)|
 
 ## 3era Entrega
 
