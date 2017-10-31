@@ -20,9 +20,10 @@
 > 
 
 #### 2. Escenario principal de éxito
-> Se presiona el botón para empezar la creación.
-> Se llena el formulario con los datos que se pidan. 
-> Se le da al botón de crear. 
+>2.1. Se presiona el botón para empezar la creación.
+>2.2. Se llena el formulario con los datos que se pidan. 
+>2.3. Se le da al botón de crear. 
+El CU termina.
 #### 3. Extensiones 
 #### 4. Sub-variaciones
 #### 5. Planificación 
@@ -48,9 +49,10 @@
 > 
 
 #### 2. Escenario principal de éxito
-> Se selecciona la maquina y/o equipo a modificar.
-> Se cambia el atributo deseado.
-> Se presiona el botón para guardar los cambios.  
+> 2.1. Se selecciona la maquina y/o equipo a modificar.
+> 2.2. Se cambia el atributo deseado.
+> 2.3. Se presiona el botón para guardar los cambios. 
+El CU termina. 
 #### 3. Extensiones 
 #### 4. Sub-variaciones
 #### 5. Planificación 
@@ -76,8 +78,9 @@
 > 
 
 #### 2. Escenario principal de éxito
-> Se selecciona la maquina y/o equipo a eliminar. 
-> Se presiona el botón para eliminar la maquina y/o equipo. 
+>2.1. Se selecciona la maquina y/o equipo a eliminar
+>2.2. Se presiona el botón para eliminar la maquina y/o equipo
+El CU termina. 
 #### 3. Extensiones 
 #### 4. Sub-variaciones
 #### 5. Planificación 
