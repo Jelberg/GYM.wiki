@@ -1,4 +1,4 @@
-## Modulo 1.1: Gestión de maquinas y equipos en general del gimnasio.   
+* * ## Modulo 1.1: Gestión de maquinas y equipos en general del gimnasio.   
 *** 
 ### Caso de Uso: Crear maquinas y/o equipos
 ### Código: CU_BOM1_01
