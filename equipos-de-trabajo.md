@@ -4,7 +4,7 @@
 |------|----------|-------------------------|
 |1|Juan Zozaya, Francisco Gonzales|1 y 2 (BackOffice)|
 |2|Yesimar Hernandez, Jorge Pinto, Laura Quiñones|3 y 4 (BackOffice)|
-|3|Alfieri Rodriguez, Pedro Apostol, Javier Hernandes|1 y 2 (BackOffice)|
+|3|Alfieri Rodriguez, Pedro Apostol, Javier Hernandes|1 y 2 (FrontOffice)|
 |4|Javier Cabrera, Minerva Gonzales, Leonardo Sotillo|3 (FrontOffice)|
 |5|Marvian Montoya, Gilbert Gomez, Simon Esperanza|4 (FrontOffice)|
 |6|Jessica Elberg, Leonardo Azocar, Mario Ali|5 (FrontOffice)|
