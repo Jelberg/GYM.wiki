@@ -1,5 +1,5 @@
 ## BACK-OFFICE
-* Modulo 1
+* [Modulo 1](https://github.com/Jelberg/GYM/wiki/bo-m01-caso-de-uso)
 * Modulo 2
 ## FRONT-OFFICE
 * Modulo 1
