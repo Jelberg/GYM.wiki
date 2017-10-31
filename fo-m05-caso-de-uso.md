@@ -26,10 +26,10 @@
 2.2. Se muestra la lista de las clases
  
 #### 3. Extensiones 
->2.1. Usuario opciona botón para que se despliegue la lista 
+>2.1. Usuario selecciona del menu para que se despliegue la lista 
 >- Se muestra lista organizada por semana
 >- Usuario puede realizar búsqueda por nombre de instructor y nombre de la clase 
->- El usuario puede regresar a la pagina principal  
+
 
 #### 4. Sub-variaciones
 #### 5. Planificación 
