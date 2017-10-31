@@ -190,3 +190,130 @@
 #### 4. Sub-variaciones
 #### 5. Planificación 
 ***
+### Caso de Uso: Valorar Clase
+### Código: CU_FOM05_05
+#### 1. Información Característica 
+
+**1.1. Pre-condiciones:**  
+>1.1.1. Conexión de red   
+1.1.2. Usuario debe estar registrado  
+1.1.3. Usuario debe haber iniciado sesión en el sistema  
+1.1.4. El usuario debe tener reservas
+
+**1.2. Condición final de éxito:**  
+>1.2.1. El usuario valorará una clase reservada asistida
+ 
+**1.3. Condición final de fallo:**  
+>1.3.1. El sistema no logra valorar la clase reservada
+  
+**1.4. Actor primario:**  
+> Usuario
+
+**1.5. Disparador:**  
+>1.5.1. El usuario selecciona la opción Valorar Clase
+
+#### 2. Escenario principal de éxito  
+>2.1. El usuario selecciona la opción Valorar Clase  
+2.2. Se muestra la lista de clases reservadas  
+2.3. El usuario selecciona la clase reservada a valorar  
+2.4. La valoración se guarda en el sistema  
+#### 3. Extensiones 
+>3.1. El usuario selecciona la opción regresar  
+#### 4. Sub-variaciones
+#### 5. Planificación 
+***
+### Caso de Uso: Comentar Clase
+### Código: CU_FOM05_05
+#### 1. Información Característica 
+
+**1.1. Pre-condiciones:**  
+>1.1.1. Conexión de red   
+1.1.2. Usuario debe estar registrado  
+1.1.3. Usuario debe haber iniciado sesión en el sistema  
+1.1.4. El usuario debe tener reservas
+
+**1.2. Condición final de éxito:**  
+>1.2.1. El usuario comentará una clase reservada
+ 
+**1.3. Condición final de fallo:**  
+>1.3.1. El usuario no logra comentar la clase reservada
+  
+**1.4. Actor primario:**  
+> Usuario
+
+**1.5. Disparador:**  
+>1.5.1. El usuario selecciona la opción Comentar Clase
+
+#### 2. Escenario principal de éxito  
+>2.1. El usuario selecciona la opción Comentar Clase  
+2.2. Se muestra la lista de clases reservadas  
+2.3. El usuario selecciona la clase reservada a comentar  
+2.4. El comentario se guarda en el sistema  
+#### 3. Extensiones 
+>3.1. El usuario selecciona la opción regresar  
+#### 4. Sub-variaciones
+#### 5. Planificación 
+***
+### Caso de Uso: Consultar Comentario
+### Código: CU_FOM05_05
+#### 1. Información Característica 
+
+**1.1. Pre-condiciones:**  
+>1.1.1. Conexión de red   
+1.1.2. Usuario debe estar registrado  
+1.1.3. Usuario debe haber iniciado sesión en el sistema  
+1.1.4. El usuario debe tener comentarios  
+
+**1.2. Condición final de éxito:**  
+>1.2.1. El usuario consultará comentarios  
+ 
+**1.3. Condición final de fallo:**  
+>1.3.1. El usuario no logra consultar comentarios
+  
+**1.4. Actor primario:**  
+> Usuario
+
+**1.5. Disparador:**  
+>1.5.1. El usuario selecciona la opción Consultar Comentarios  
+
+#### 2. Escenario principal de éxito  
+>2.1. El usuario selecciona la opción Consultar Comentarios  
+2.2. Se muestran los comentarios hechos por reservas  
+#### 3. Extensiones 
+>3.1. El usuario selecciona la opción regresar  
+#### 4. Sub-variaciones
+#### 5. Planificación 
+***
+
+### Caso de Uso: Eliminar Comentario
+### Código: CU_FOM05_05
+#### 1. Información Característica 
+
+**1.1. Pre-condiciones:**  
+>1.1.1. Conexión de red   
+1.1.2. Usuario debe estar registrado  
+1.1.3. Usuario debe haber iniciado sesión en el sistema  
+1.1.4. El usuario debe tener comentarios  
+
+**1.2. Condición final de éxito:**  
+>1.2.1. El usuario eliminará comentarios  
+ 
+**1.3. Condición final de fallo:**  
+>1.3.1. El usuario no logra eliminar comentarios  
+  
+**1.4. Actor primario:**  
+> Usuario
+
+**1.5. Disparador:**  
+>1.5.1. El usuario selecciona la opción Eliminar Comentarios  
+
+#### 2. Escenario principal de éxito  
+>2.1. El usuario selecciona la opción Eliminar Comentarios  
+2.2. Se muestran los comentarios hechos por reservas  
+2.3. El usuario selecciona el/los comentarios a eliminar  
+2.4. Se eliminan el/los comentarios del sistema  
+#### 3. Extensiones 
+>3.1. El usuario selecciona la opción regresar  
+#### 4. Sub-variaciones
+#### 5. Planificación 
+***
