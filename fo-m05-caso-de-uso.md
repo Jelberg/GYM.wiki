@@ -191,7 +191,7 @@
 #### 5. Planificación 
 ***
 ### Caso de Uso: Valorar Clase
-### Código: CU_FOM05_05
+### Código: CU_FOM05_06
 #### 1. Información Característica 
 
 **1.1. Pre-condiciones:**  
@@ -223,7 +223,7 @@
 #### 5. Planificación 
 ***
 ### Caso de Uso: Comentar Clase
-### Código: CU_FOM05_05
+### Código: CU_FOM05_07
 #### 1. Información Característica 
 
 **1.1. Pre-condiciones:**  
@@ -255,7 +255,7 @@
 #### 5. Planificación 
 ***
 ### Caso de Uso: Consultar Comentario
-### Código: CU_FOM05_05
+### Código: CU_FOM05_08
 #### 1. Información Característica 
 
 **1.1. Pre-condiciones:**  
@@ -286,7 +286,7 @@
 ***
 
 ### Caso de Uso: Eliminar Comentario
-### Código: CU_FOM05_05
+### Código: CU_FOM05_09
 #### 1. Información Característica 
 
 **1.1. Pre-condiciones:**  
