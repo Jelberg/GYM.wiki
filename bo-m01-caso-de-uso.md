@@ -1,4 +1,4 @@
-## Modulo 1.2: Gestión de ejercicios por maquinas y/o equipos   
+## Modulo 1.1: Gestión de maquinas y equipos en general del gimnasio.   
 *** 
 ### Caso de Uso: 
 ### Código: 
@@ -26,7 +26,7 @@
 #### 4. Sub-variaciones
 #### 5. Planificación 
 ***
-## Modulo 1.1: Gestión de maquinas y equipos en general del gimnasio.   
+## Modulo 1.2: Gestión de ejercicios por maquinas y/o equipos.    
 *** 
 ### Caso de Uso: 
 ### Código: 
