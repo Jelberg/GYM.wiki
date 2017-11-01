@@ -1,4 +1,4 @@
-El propósito de este documento es informar y documentar las funcionalidades, requisitos y requerimientos del software, el cual esta dirigida a los desarrolladores para los sigientes propositos:
+Este documento esta dirigido a los desarrolladores del proyecto el cual se dispone de la realizacion de este para los sigientes propositos:
 
 * Definir la funcionalidades del proyecto GIMNASIO para que quede de manera clara y concisa la finalidad de este para los desarrolladores.
 * Denir los usuarion finales para determinar a quienes esta dirigido el sistema.
