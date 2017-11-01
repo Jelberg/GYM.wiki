@@ -2,7 +2,7 @@
 ## Documento ERS
 ***
 * Introduccion
-   + Propósito
+   + [Propósito](https://github.com/Jelberg/GYM/wiki/Proposito)
    + Ambito del Sistema
    + [Definiciones, acronimos y abreviaturas](https://github.com/Jelberg/GYM/wiki/glosario)
    + Referencias
