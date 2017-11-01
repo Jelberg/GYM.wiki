@@ -16,12 +16,10 @@
    + Suposiciones y dependencias
    + Requisitos futuros
 
-* Requisitos especificos 
-   + Interfaces externas 
-   + Funciones 
-   + Requisitos de rendimiento
-   + Restricciones de diseño
-   + Atributos del sistema 
+* Requerimientos 
+   + Especificacion de estandar para la identificacion de requerimientos 
+   + Requerimientos Funcionales
+   + Requerimientos no funcionales
    + Otros requisitos
 
 * Apendice
