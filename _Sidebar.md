@@ -5,7 +5,7 @@
    + [Propósito](https://github.com/Jelberg/GYM/wiki/Proposito)
    + Ambito del Sistema
    + [Definiciones, acronimos y abreviaturas](https://github.com/Jelberg/GYM/wiki/glosario)
-   + Referencias
+   + [Referencias](https://github.com/Jelberg/GYM/wiki/Referencias)
    + Vision general del documento
 
 * Descripcion general
