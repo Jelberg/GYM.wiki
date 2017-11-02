@@ -12,28 +12,34 @@
 # Haber accedido al sistema como usuario.
 |-
 !Condición Final del Éxito
-|Ingreso del Usuario al Sistema.
+|Reservar un entrenador de forma exitosa.
 |-
 !Condición Final de Fallo
-|El usuario no logre ingresar al sistema.
+|El usuario no logre reservar al entrenador.
 |-
 !Actor Primario
 |*Usuario.
 |-
 !Disparador
-|Introduce su “Usuario” y “Contraseña” y luego selecciona la opción “Aceptar”.
+|El actor cliquea en el botón "Reservar Entrenador".
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-# El usuario introduce su Usuario y Contraseña y luego selecciona la opción Aceptar.
-# El sistema despliega el Dashboard inicial desde donde se accede a los distintos módulos. El CU termina.
+# El usuario en el perfil de reserva, cliquea el botón "Reservar Entrenador".
+# El sistema ofrece la lista de entrenadores y el usuario elige un entrenador.
+# El sistema despliega los horarios disponibles para dicho entrenador.
+# El usuario selecciona el horario y hace clic en "Ok".
+# El sistema despliega un mensaje de confirmación.
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-# 1-A. El Usuario o el Password introducido es incorrecto.
-# 1-A1. El sistema muestra un mensaje informativo “Usuario o Contraseña Incorrecta”.
+# 1-A. El usuario no encuentra el entrenador que busca y cancela la reserva haciendo clic en "Cancelar".
+# 2-A. El entrenador no cuenta con horarios disponibles, el sistema muestra un mensaje.
+# 4-A. El usuario no selecciona un horario y hace clic en "Cancelar".
+# 4-B. El usuario no selecciona un horario y hace clic en "Ok". El sistema arroja una advertencia que debe elegir un horario a reservar.
+# 5-A. El sistema no puede realizar la reserva y arroja un mensaje de error.
 |-
 |}
 
