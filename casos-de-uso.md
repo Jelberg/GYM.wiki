@@ -1,11 +1,11 @@
 ## BACK-OFFICE
-* [Modulo 1](https://github.com/Jelberg/GYM/wiki/bo-m01-caso-de-uso)
-* Modulo 2
+* [Módulo 1](https://github.com/Jelberg/GYM/wiki/bo-m01-caso-de-uso)
+* [Módulo 2](https://github.com/Jelberg/GYM/wiki/bo-m02-caso-de-uso)
 ## FRONT-OFFICE
-* Modulo 1
-* Modulo 2
-* [Modulo 3](https://github.com/Jelberg/GYM/wiki/fo-m03-caso-de-uso)
-* Modulo 4
-* [Modulo 5](https://github.com/Jelberg/GYM/wiki/fo-m05-caso-de-uso)
-* Modulo 6
-* Modulo 7
+* [Módulo 1](https://github.com/Jelberg/GYM/wiki/fo-m01-caso-de-uso)
+* [Módulo 2](https://github.com/Jelberg/GYM/wiki/fo-m02-caso-de-uso)
+* [Módulo 3](https://github.com/Jelberg/GYM/wiki/fo-m03-caso-de-uso)
+* [Módulo 4](https://github.com/Jelberg/GYM/wiki/fo-m04-caso-de-uso)
+* [Módulo 5](https://github.com/Jelberg/GYM/wiki/fo-m05-caso-de-uso)
+* [Módulo 6](https://github.com/Jelberg/GYM/wiki/fo-m06-caso-de-uso)
+* [Módulo 7](https://github.com/Jelberg/GYM/wiki/fo-m07-caso-de-uso)
