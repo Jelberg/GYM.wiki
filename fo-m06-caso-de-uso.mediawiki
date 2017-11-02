@@ -1,8 +1,3 @@
-## Módulo 6: Módulo para la reserva, evaluación y comunicación con los entrenadores   
-*** 
-### Caso de Uso: Reservar entrenador
-### Código: CU_FOM06_01
-
 ==Módulo 6==
 === Módulo para la reserva, evaluación y comunicación con los entrenadores ===
 
@@ -14,6 +9,7 @@
 |-
 |colspan="2"|
 # Conexión de Red.
+# Haber accedido al sistema como usuario.
 |-
 !Condición Final del Éxito
 |Ingreso del Usuario al Sistema.
