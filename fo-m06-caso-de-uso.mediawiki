@@ -158,3 +158,208 @@
 |-
 |}
 
+{|
+!Caso de Uso
+|GYM_CU_FO_06_5 (Asignar Rutina a un Usuario)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Conexión de Red.
+# Haber accedido al sistema como entrenador.
+|-
+!Condición Final del Éxito
+|La rutina es asignada al Usuario.
+|-
+!Condición Final de Fallo
+|El sistema no logra asignar la rutina.
+|-
+!Actor Primario
+|*Entrenador.
+|-
+!Disparador
+|El actor cliquea en el botón "Asignar Rutina".
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El entrenador cliquea el botón "Asignar Rutina".
+# El sistema ofrece la lista de usuarios.
+# El actor elige el usuario al cual desea asignar la rutina.
+# El sistema muestra la lista de rutinas disponibles.
+# El entrenador selecciona la rutina y hace clic en "Ok".
+# El sistema asigna la rutina y muestra un mensaje de éxito al entrenador.
+# El sistema notifica al usuario de la rutina asignada.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+# 2-A. No hay usuarios en el sistema, se muestra un mensaje.
+# 3-A. No hay rutinas en el sistema, se muestra un mensaje.
+# 4-A. El entrenador hace clic en "Cancelar" y no se realiza la asignación.
+|-
+|}
+
+{|
+!Caso de Uso
+|GYM_CU_FO_06_6 (Consultar rutinas asignadas)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Conexión de Red.
+# Haber accedido al sistema como entrenador.
+|-
+!Condición Final del Éxito
+|Se pueden consultar las rutinas asignadas a un usuario
+|-
+!Condición Final de Fallo
+|El sistema no logra mostrar las rutinas.
+|-
+!Actor Primario
+|*Entrenador.
+|-
+!Disparador
+|El actor cliquea en el botón "Ver Rutinas Asignadas".
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El entrenador cliquea el botón "Ver Rutinas Asignadas".
+# El sistema muestra una tabla de las rutinas con los usuarios a los cuales se le asignó.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+# 1-A. No se han asignado rutinas, el sistema muestra un mensaje.
+# 2-A. El entrenador desea desasignar una rutina a un usuario.
+|-
+|}
+
+{|
+!Caso de Uso
+|GYM_CU_FO_06_7 (Desasignar rutina)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Conexión de Red.
+# Haber accedido al sistema como entrenador.
+|-
+!Condición Final del Éxito
+|Se desasigna la rutina del usuario
+|-
+!Condición Final de Fallo
+|El sistema no logra desasociar la rutina.
+|-
+!Actor Primario
+|*Entrenador.
+|-
+!Disparador
+|El actor cliquea en el botón "Ver Rutinas Asignadas".
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El entrenador cliquea el botón "Ver Rutinas Asignadas".
+# El sistema muestra una tabla de las rutinas con los usuarios a los cuales se le asignó.
+# El entrenador cliquea el botón "Desactivar" en la rutina que desea desasignar.
+# El sistema muestra un mensaje de confirmación.
+# El entrenador elige "Ok" y el sistema desasigna la rutina.
+# El sistema muestra un mensaje de éxito.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+# 1-A. El entrenador no ha asignado rutinas, el sistema muestra un mensaje.
+# 5-A. El entrenador elige "Cancelar" y es retornado a la ventana anterior sin cambios.
+# 6-A El sistema falla con la desactivación y muestra un mensaje de error.
+|-
+|}
+
+
+{|
+!Caso de Uso
+|GYM_CU_FO_06_8 (Evaluar Progreso en Rutina)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Conexión de Red.
+# Haber accedido al sistema como entrenador.
+|-
+!Condición Final del Éxito
+|Evaluar un progreso de rutina exitosamente.
+|-
+!Condición Final de Fallo
+|La evaluación no se pudo guardar.
+|-
+!Actor Primario
+|*Entrenador.
+|-
+!Disparador
+|El actor cliquea en el botón "Evaluar Progreso".
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El entrenador cliquea el botón "Evaluar Progreso".
+# El sistema muestra el listado de usuarios asociados al entrenador logeado.
+# El actor elige el usuario a evluar.
+# El sistema muestra el listado de rutinas asignadas al usuario.
+# El entrenador elige la rutina.
+# El sistema habilita los campos para la evaluación.
+# El entrenador ingresa la información y cliquea en el botón "Ok".
+# El sistema guarda la evaluación y despliega un mensaje de éxito.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+# 2-A. El entrenador no posee usuarios asociados, el sistema muestra un mensaje.
+# 4-A. El usuario no posee rutinas asignadas, el sistema muestra un mensaje.
+# 6-A. El entrenador no desea guardar la información y cliquea en el botón "Cancelar", es devuelto a la pantalla anterior.
+# 8-A. El sistema falla al guardar la evaluación, muestra un mensaje de error.
+|-
+|}
+
+{|
+!Caso de Uso
+|GYM_CU_FO_06_9 (Consultar Progreso en Rutina)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Conexión de Red.
+# Haber accedido al sistema como entrenador.
+|-
+!Condición Final del Éxito
+|Consultar el progreso de rutina exitosamente.
+|-
+!Condición Final de Fallo
+|La evaluación no pudo ser mostrada
+|-
+!Actor Primario
+|*Entrenador.
+|-
+!Disparador
+|El actor cliquea en el botón "Consultar Progreso en Rutina".
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El entrenador cliquea el botón "Consultar Progreso en Rutina".
+# El sistema muestra el listado de usuarios asociados al entrenador logeado.
+# El actor elige el usuario a consultar progreso.
+# El sistema muestra el listado de rutinas asignadas al usuario.
+# El entrenador elige la rutina.
+# El sistema muestra la evaluación y más detalles.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+# 2-A. El entrenador no posee usuarios asociados, el sistema muestra un mensaje.
+# 4-A. El usuario no posee rutinas asignadas, el sistema muestra un mensaje.
+# 6-A. El entrenador desea editar o eliminar la evaluación y hace clic en alguna de las opciones.
+# 6-B. El sistema falla al listar el detalle de la evaluación, muestra un mensaje de error.
+|-
+|}
