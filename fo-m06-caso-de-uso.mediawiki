@@ -324,7 +324,7 @@
 
 {|
 !Caso de Uso
-|GYM_CU_FO_06_9 (Consultar Progreso en Rutina)
+|GYM_CU_FO_06_9 (Consultar Progreso en Rutina - Entrenador)
 |-
 !colspan="2"|Precondiciones
 |-
@@ -361,5 +361,140 @@
 # 4-A. El usuario no posee rutinas asignadas, el sistema muestra un mensaje.
 # 6-A. El entrenador desea editar o eliminar la evaluación y hace clic en alguna de las opciones.
 # 6-B. El sistema falla al listar el detalle de la evaluación, muestra un mensaje de error.
+|-
+|}
+
+{|
+!Caso de Uso
+|GYM_CU_FO_06_10 (Editar Evaluación Progreso)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Conexión de Red.
+# Haber accedido al sistema como entrenador.
+|-
+!Condición Final del Éxito
+|Editar la evaluación del progreso de rutina exitosamente.
+|-
+!Condición Final de Fallo
+|La evaluación no pudo ser editada, los cambios no se guardaron.
+|-
+!Actor Primario
+|*Entrenador.
+|-
+!Disparador
+|El actor cliquea en el botón "Editar".
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El entrenador cliquea el botón "Consultar Progreso en Rutina".
+# El sistema muestra el listado de usuarios asociados al entrenador logeado.
+# El actor elige el usuario a consultar progreso.
+# El sistema muestra el listado de rutinas asignadas al usuario.
+# El entrenador elige la rutina.
+# El sistema muestra la evaluación y más detalles.
+# El entrenador cliquea en "Editar"
+# El sistema habilita los campos para edición.
+# El entrenador realiza las ediciones y hace clic en "Ok".
+# El sistema guarda los cambios y muestra un mensaje de éxito.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+# 2-A. El entrenador no posee usuarios asociados, el sistema muestra un mensaje.
+# 4-A. El usuario no posee rutinas asignadas, el sistema muestra un mensaje.
+# 6-A. El entrenador desea editar o eliminar la evaluación y hace clic en alguna de las opciones.
+# 6-B. El sistema falla al listar el detalle de la evaluación, muestra un mensaje de error.
+# 9-A El entrenador no desea guardar los cambios y cliquea en "Cancelar", es devuelto a la pantalla anterior.
+# 10-A El sistema falla al realizar la edición, muestra un mensaje de error.
+|-
+|}
+
+{|
+!Caso de Uso
+|GYM_CU_FO_06_11 (Eliminar Evaluación Progreso)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Conexión de Red.
+# Haber accedido al sistema como entrenador.
+|-
+!Condición Final del Éxito
+|Eliminar la evaluación del progreso de rutina exitosamente.
+|-
+!Condición Final de Fallo
+|La evaluación no pudo ser eliminada de base de datos.
+|-
+!Actor Primario
+|*Entrenador.
+|-
+!Disparador
+|El actor cliquea en el botón "Eliminar".
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El entrenador cliquea el botón "Consultar Progreso en Rutina".
+# El sistema muestra el listado de usuarios asociados al entrenador logeado.
+# El actor elige el usuario a consultar progreso.
+# El sistema muestra el listado de rutinas asignadas al usuario.
+# El entrenador elige la rutina.
+# El sistema muestra la evaluación y más detalles.
+# El entrenador cliquea en "Eliminar"
+# El sistema muestra un mensaje de confirmación.
+# El entrenador hace clic en "Ok".
+# El sistema elimina la evaluación de base de datos y muestra un mensaje de éxito.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+# 2-A. El entrenador no posee usuarios asociados, el sistema muestra un mensaje.
+# 4-A. El usuario no posee rutinas asignadas, el sistema muestra un mensaje.
+# 6-A. El entrenador desea editar o eliminar la evaluación y hace clic en alguna de las opciones.
+# 6-B. El sistema falla al listar el detalle de la evaluación, muestra un mensaje de error.
+# 9-A El entrenador no desea eliminar y cliquea en "Cancelar", es devuelto a la pantalla anterior.
+# 10-A El sistema falla al eliminar la edición, muestra un mensaje de error.
+|-
+|}
+
+
+{|
+!Caso de Uso
+|GYM_CU_FO_06_12 (Consultar Progreso en Rutina - Usuario)
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Conexión de Red.
+# Haber accedido al sistema como usuario.
+|-
+!Condición Final del Éxito
+|Consultar el progreso de rutina exitosamente.
+|-
+!Condición Final de Fallo
+|La evaluación no pudo ser mostrada
+|-
+!Actor Primario
+|*Usuario.
+|-
+!Disparador
+|El actor cliquea en el botón "Consultar Progreso en Rutina".
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El entrenador cliquea el botón "Consultar Progreso en Rutina".
+# El sistema muestra el listado de rutinas asignadas al usuario.
+# El usuario elige la rutina.
+# El sistema muestra la evaluación y más detalles.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+# 2-A. El usuario no posee rutinas asignadas, el sistema muestra un mensaje.
+# 4-A. El sistema falla al listar el detalle de la evaluación, muestra un mensaje de error.
 |-
 |}
