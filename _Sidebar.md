@@ -24,7 +24,8 @@
 
 * Apendice
    + [Casos de Uso](https://github.com/Jelberg/GYM/wiki/casos-de-uso)
-   + [Diagrama de casos de uso](https://github.com/Jelberg/GYM/wiki/diagrama-de-casos-de-uso)
+   + [Diagramas de Casos de Uso](https://github.com/Jelberg/GYM/wiki/diagrama-de-casos-de-uso)
+   + [Diagramas de Secuencia](https://github.com/Jelberg/GYM/wiki/diagramas-de-secuencia)
    + Modelo Entidad-Relación
    + Modelo de Dominio
    + Diagrama de Clases
