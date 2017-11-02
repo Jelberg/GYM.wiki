@@ -3,14 +3,12 @@
 ### Caso de Uso: Reservar entrenador
 ### Código: CU_FOM06_01
 
-==Módulo 1==
-=== Módulo de ingreso, seguridad y landing page===
-Este módulo se encarga del del ingreso al BackOffice del sistema, asi como de su
-seguridad mediante técnicas de encriptamiento y un servicio de login.
+==Módulo 6==
+=== Módulo para la reserva, evaluación y comunicación con los entrenadores ===
 
 {|
 !Caso de Uso
-|RES_CU_BO_01_1 (Iniciar sesión)
+|GYM_CU_FO_06_1 (Reservar Entrenador)
 |-
 !colspan="2"|Precondiciones
 |-
