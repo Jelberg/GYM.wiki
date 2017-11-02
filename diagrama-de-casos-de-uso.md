@@ -11,10 +11,10 @@
 ### Módulo 5 - *Reservacion de las clases y evaluacion a los instructores*
 * [Caso de Uso 5.1](https://ibb.co/eBqui6)
 ### Módulo 6
-* [GYM_CU_FO_06_1, GYM_CU_FO_06_2, GYM_CU_FO_06_3, GYM_CU_FO_06_4](https://ibb.co/nh3Z3G)
+* [Reserva de Entrenador](https://ibb.co/fTh0cb): GYM_CU_FO_06_1, GYM_CU_FO_06_2, GYM_CU_FO_06_3, GYM_CU_FO_06_4
 * [Asignación de Rutina](https://ibb.co/dViqcb): GYM_CU_FO_06_5, GYM_CU_FO_06_6, GYM_CU_FO_06_7
-* [GYM_CU_FO_06_8, GYM_CU_FO_06_9, GYM_CU_FO_06_10](https://ibb.co/nh3Z3G)
-* [GYM_CU_FO_06_11, GYM_CU_FO_06_12, GYM_CU_FO_06_13](https://ibb.co/nh3Z3G)
+* [Evaluación Progreso Rutina](https://ibb.co/g68TVw):GYM_CU_FO_06_8, GYM_CU_FO_06_9, GYM_CU_FO_06_10, GYM_CU_FO_06_11, GYM_CU_FO_06_12
+* [Comunicación Usuario - Entrenador](https://ibb.co/g1u7OG):GYM_CU_FO_06_13, GYM_CU_FO_06_14
 ### Módulo 7
 
 
