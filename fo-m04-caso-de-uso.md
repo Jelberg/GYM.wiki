@@ -67,3 +67,39 @@
 
 #### 4. Sub-variaciones
 #### 5. Planificación 
+
+*** 
+### Caso de Uso: Compartir progreso
+### Código: CU_FOM04_03
+#### 1. Información Característica 
+
+**1.1. Pre-condiciones:**  
+>1.1.1. Usuario debe estar registrado.   
+1.1.2. Conexión de red  
+1.2.3. Usuario debe autenticarse en el sistema
+
+**1.2. Condición final de éxito:**  
+>1.2.1. El usuario comparte el progreso de peso. 
+ 
+**1.3. Condición final de fallo:**  
+>1.3.1. El usuario no comparte su progreso.
+  
+**1.4. Actor primario:**  
+> Usuario
+
+**1.5. Disparador:**  
+>1.5.1. El usuario presiona la opción de "Compartir" en el submenú de cada progreso.
+
+#### 2. Escenario principal de éxito
+>2.1. El usuario presiona la opción de "Compartir" en el submenú de cada progreso.  
+2.2. El usuario ve una lista con todos sus amigos.  
+2.3. El usuario selecciona a los amigos con quienes desea compartir su progreso. 
+2.4. El usuario presiona la opción de aceptar.  
+2.5. El usuario comparte su progreso con éxito.
+2.6. Fin del caso de uso.
+#### 3. Extensiones 
+>2.1.1. El usuario presiona la opción de cancelar.
+
+
+#### 4. Sub-variaciones
+#### 5. Planificación 
