@@ -196,7 +196,7 @@
 
 #### 2. Escenario principal de éxito
 >2.1. El usuario selecciona la opción "Progreso de Medidas" en el menú.  
-2.2. El usuario ve el progreso de su peso de las ultimas cuatro (4) semanas a través de una gráfica.  
+2.2. El usuario ve el progreso de su peso de los últimos meses a través de una gráfica.  
 2.3. Fin del caso de uso. 
 #### 3. Extensiones 
 >2.3.1. El usuario presiona la opción de cancelar.
