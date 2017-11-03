@@ -98,7 +98,39 @@
 2.5. El usuario comparte su progreso con éxito.
 2.6. Fin del caso de uso.
 #### 3. Extensiones 
->2.1.1. El usuario presiona la opción de cancelar.
+>2.1.1. El usuario presiona la opción de regresar.
+
+
+#### 4. Sub-variaciones
+#### 5. Planificación 
+
+*** 
+### Caso de Uso: Consultar comentarios
+### Código: CU_FOM04_04
+#### 1. Información Característica 
+
+**1.1. Pre-condiciones:**  
+>1.1.1. Usuario debe estar registrado.   
+1.1.2. Conexión de red  
+1.2.3. Usuario debe autenticarse en el sistema
+
+**1.2. Condición final de éxito:**  
+>1.2.1. El usuario consulta los comentarios de sus progresos. 
+ 
+**1.3. Condición final de fallo:**  
+>1.3.1. El usuario no consulta los comentarios de sus progresos.
+  
+**1.4. Actor primario:**  
+> Usuario
+
+**1.5. Disparador:**  
+>1.5.1. El usuario presiona la opción de "Comentarios" en el submenú de cada progreso.
+
+#### 2. Escenario principal de éxito
+>2.1. El usuario presiona la opción de "Comentarios" en el submenú de cada progreso.  
+2.2. El usuario ve una lista con todos los comentarios de su progreso.  
+#### 3. Extensiones 
+>2.1.1. El usuario presiona la opción de regresar.
 
 
 #### 4. Sub-variaciones
