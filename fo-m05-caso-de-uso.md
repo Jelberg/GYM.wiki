@@ -7,7 +7,7 @@
 **1.1. Pre-condiciones:**  
 >1.1.1. Usuario debe estar registrado.   
 1.1.2. Conexión de red  
-1.2.3. Usuario debe loggearse en el sistema
+1.1.3. Usuario debe loggearse en el sistema
 
 **1.2. Condición final de éxito:**  
 >1.2.1. Muestra la lista de clases disponibles. 
@@ -26,7 +26,7 @@
 2.2. Se muestra la lista de las clases
  
 #### 3. Extensiones 
->2.1. Usuario selecciona del menu para que se despliegue la lista 
+>2.1. Usuario selecciona del menú para que se despliegue la lista 
 >- Se muestra lista organizada por semana
 >- Usuario puede realizar búsqueda por nombre de instructor y nombre de la clase 
 
@@ -62,8 +62,8 @@
 2.4. Se informa al usuario que la clase ha sido registrada  
 
 #### 3. Extensiones
->3.1. El usuario puede acceder a Eliminar la Reserva  
-3.2. Si intenta hacer dos reservas en el mismo horario arrojará un mensaje de error  
+>2.4. El usuario puede acceder a Eliminar la Reserva  
+2.2. Si intenta hacer dos reservas en el mismo horario arrojará un mensaje de error  
 
 #### 4. Sub-variaciones
 #### 5. Planificación 
@@ -125,7 +125,7 @@
 >2.1. El usuario selecciona la opción "Ver Valoración" en el menú de reservas de clases  
 2.2. Se muestra la valoración obtenida en cada clase  
 #### 3. Extensiones 
->3.1. El usuario selecciona la opción regresar  
+>2.2. El usuario selecciona la opción regresar  
 #### 4. Sub-variaciones
 #### 5. Planificación 
 ***
@@ -156,7 +156,7 @@
 2.2. El usuario selecciona la valoración a eliminar  
 2.3. Se elimina la valoración seleccionada del sistema    
 #### 3. Extensiones 
->3.1. El usuario selecciona la opción regresar  
+>2.1. El usuario selecciona la opción regresar  
 #### 4. Sub-variaciones
 #### 5. Planificación 
 ***
