@@ -10,7 +10,7 @@
 
 * Descripcion general
    + Perspectiva del producto
-   + Funciones del producto
+   + [Funciones del producto](https://github.com/Jelberg/GYM/wiki/Funciones-del-producto)
    + Caracteristicas de los usuarios
    + Restricciones
    + Suposiciones y dependencias
