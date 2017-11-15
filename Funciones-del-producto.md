@@ -1,4 +1,3 @@
-# Funciones del producto:
 ## Dentro de las funciones principales del sistema, podremos encontrar:
 
 ********Registro de usuario********: característica ideada para la personalización del contenido, desde la reserva de clases y entrenadores, así como la asignación de rutinas y chequeo de progreso.
