@@ -1,6 +1,6 @@
 ## Dentro de las funciones principales del sistema, podremos encontrar:
 
-********Registro de usuario********: característica ideada para la personalización del contenido, desde la reserva de clases y entrenadores, así como la asignación de rutinas y chequeo de progreso.
+* ********Registro de usuario********: característica ideada para la personalización del contenido, desde la reserva de clases y entrenadores, así como la asignación de rutinas y chequeo de progreso.
 
 * ****Administración de rutina diaria****: característica que permite gestionar a detalle la rutina que lleve a cabo la persona, se podrán gestionar los ejercicios, maquinas, series, repeticiones y peso.
 
