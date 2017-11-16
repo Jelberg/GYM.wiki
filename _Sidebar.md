@@ -6,7 +6,7 @@
    + [Ámbito del Sistema](https://github.com/Jelberg/GYM/wiki/%C3%81mbito-del-sistema)
    + [Definiciones, acrónimos y abreviaturas](https://github.com/Jelberg/GYM/wiki/glosario)
    + [Referencias](https://github.com/Jelberg/GYM/wiki/Referencias)
-   + Visión general del documento
+   + [Visión general del documento](https://github.com/Jelberg/GYM/wiki/Visi%C3%B3n-General-del-Documento)
 
 * Descripción general
    + Perspectiva del producto
