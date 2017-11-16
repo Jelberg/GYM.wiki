@@ -1,5 +1,7 @@
 A continuación, se describe a grandes rasgos lo que el sistema para la gestión e interacción con el gimnasio (de ahora en adelante "Gimnasio") propiedad del cliente Carlo Margurno realizará.
 
+Estos requerimientos, que en secciones posteriores (Funciones del producto) se describirán con mas detalle, son los objetivos que esperamos alcanzar al final del ciclo de desarrollo, de manera de proveer con características útiles tanto a los usuarios del gimnasio como a sus administradores.
+
 El sistema solicitado cuenta con dos módulos principales:
 
    ## Back Office
