@@ -3,7 +3,7 @@
 ***
 * Introducción
    + [Propósito](https://github.com/Jelberg/GYM/wiki/Proposito)
-   + Ámbito del Sistema
+   + [Ámbito del Sistema](https://github.com/Jelberg/GYM/wiki/%C3%81mbito-del-sistema)
    + [Definiciones, acrónimos y abreviaturas](https://github.com/Jelberg/GYM/wiki/glosario)
    + [Referencias](https://github.com/Jelberg/GYM/wiki/Referencias)
    + Visión general del documento
