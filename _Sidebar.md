@@ -9,7 +9,7 @@
    + [Visión general del documento](https://github.com/Jelberg/GYM/wiki/Visi%C3%B3n-General-del-Documento)
 
 * Descripción general
-   + Perspectiva del producto
+   + [Perspectiva del producto] (https://github.com/Jelberg/GYM/wiki/Perspectiva-del-Producto)
    + [Funciones del producto](https://github.com/Jelberg/GYM/wiki/Funciones-del-producto)
    + [Características de los usuarios](https://github.com/Jelberg/GYM/wiki/Caracter%C3%ADsticas-de-los-usuarios)
    + Restricciones
