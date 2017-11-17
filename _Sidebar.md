@@ -26,7 +26,7 @@
    + [Casos de Uso](https://github.com/Jelberg/GYM/wiki/casos-de-uso)
    + [Diagramas de Casos de Uso](https://github.com/Jelberg/GYM/wiki/diagrama-de-casos-de-uso)
    + [Diagramas de Secuencia](https://github.com/Jelberg/GYM/wiki/diagramas-de-secuencia)
-   + Modelo Entidad-Relación
+   + [Modelo Entidad-Relación](https://github.com/Jelberg/GYM/wiki/Modelo-Entidad-Relaci%C3%B3n)
    + Modelo de Dominio
    + Diagrama de Clases
 
