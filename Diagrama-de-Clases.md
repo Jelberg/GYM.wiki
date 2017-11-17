@@ -1,0 +1,1 @@
+![](https://image.ibb.co/hW4ihm/DIAGRAMA_DE_CLASES_GYM.png)
