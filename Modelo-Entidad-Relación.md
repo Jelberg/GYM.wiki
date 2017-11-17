@@ -1,1 +1,1 @@
-![](https://ibb.co/i1jbJR)![](https://ibb.co/cR9Xsm)
+![](https://image.ibb.co/gJdQCm/Modelo_entidad_relacion_gym.png)
