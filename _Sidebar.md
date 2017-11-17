@@ -18,7 +18,7 @@
 
 * Requerimientos 
    + Especificación de estándar para la identificación de requerimientos 
-   + Requerimientos Funcionales
+   + [Requerimientos Funcionales](https://github.com/Jelberg/GYM/wiki/Requerimientos-Funcionales)
    + Requerimientos no funcionales
    + Otros requisitos
 
