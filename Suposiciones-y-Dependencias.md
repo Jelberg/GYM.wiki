@@ -1,2 +1,2 @@
 # Suposiciones y Dependencias
-Principalmente se asume que el usuario debe tener instalada la aplicación en su teléfono celular para poder utilizarla. También se asume que para que el sistema funcione correctamente, debe existir disponible un servidor con el sistema operativo windows más actualizado, con el manejador de base de datos POSTGRESQL.
+Principalmente se asume que el usuario debe tener instalada la aplicación en su teléfono celular para poder utilizarla. También se asume que para que el sistema funcione correctamente a nivel de computadora, debe existir disponible un servidor con el sistema operativo windows más actualizado, con el manejador de base de datos POSTGRESQL.
