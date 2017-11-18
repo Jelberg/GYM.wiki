@@ -7,7 +7,7 @@
 ### Módulo 1
 ### Módulo 2
 ### Módulo 3 
-* [Caso de Uso 4](https://ibb.co/eOsOhm)
+* [Caso de Uso 3](https://ibb.co/eOsOhm)
 ### Módulo 4 
 * [Caso de Uso 4](https://ibb.co/mka47b)
 ### Módulo 5 - *Reservacion de las clases y evaluacion a los instructores*
