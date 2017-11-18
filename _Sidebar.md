@@ -33,11 +33,15 @@
 * Introduccion
    + Proposito
    + Alcance
-   + Usuarios interesados
-* Referencias
-* Definicion, acronimos y abreviaturas 
+   + Usuarios interesados  
+
+* Referencias  
+
+* Definicion, acronimos y abreviaturas  
+ 
 * Framework conceptual
    + Descripcion de la arquitectura de contexto
-   + Usos de las descripciones de la arquitectura
+   + Usos de las descripciones de la arquitectura  
+
 * Descripciones practicas de la arquitectura
    + Documentacion de la arquitectura
