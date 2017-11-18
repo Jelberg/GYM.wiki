@@ -19,7 +19,7 @@
 * Requerimientos 
    + [Especificación de estándar para la identificación de requerimientos](https://github.com/Jelberg/GYM/wiki/Estandar-de-los-Requerimientos) 
    + [Requerimientos Funcionales](https://github.com/Jelberg/GYM/wiki/Requerimientos-Funcionales)
-   + Requerimientos no funcionales
+   + [Requerimientos no funcionales](https://github.com/Jelberg/GYM/wiki/Requerimiento-no-Funcionales)
 
 
 * Apéndice
