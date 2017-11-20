@@ -13,7 +13,7 @@
    + [Funciones del producto](https://github.com/Jelberg/GYM/wiki/Funciones-del-producto)
    + [Características de los usuarios](https://github.com/Jelberg/GYM/wiki/Caracter%C3%ADsticas-de-los-usuarios)
    + [Suposiciones y Dependencias](https://github.com/Jelberg/GYM/wiki/Suposiciones-y-Dependencias)
-   + Restricciones
+
 
 * Requerimientos 
    + [Especificación de estándar para la identificación de requerimientos](https://github.com/Jelberg/GYM/wiki/Estandar-de-los-Requerimientos) 
