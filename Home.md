@@ -19,12 +19,12 @@
 |-----|-------|------------------------|------------|
 |1||||
 |1||||
-|2||||
-|2||||
-|2||||
-|6|Hernández Yesimar|||
-|6|Pinto Jorge|||
-|6|Quiñones Laura|||
+|2|Hernández Yesimar|Registro de Usuario y login||
+|2|Pinto Jorge|Registro de Usuario y login||
+|2|Quiñones Laura|Registro de Usuario y login||
+|3||||
+|3||||
+|3||||
 |4||||
 |4||||
 |4||||
