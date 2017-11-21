@@ -31,7 +31,7 @@
 |5||||
 |5||||
 |5||||
-|6|Jessica Elberg|Modulo 4||
+|6|Jessica Elberg|Modulo 4|Agregar Peso, Agregar Medida, Consultar progreso del peso|
 |6|Leonardo Azocar|Modulo 4||
 |6|Mario Ali|Modulo 4||
 |7||||
