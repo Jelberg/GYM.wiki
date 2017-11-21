@@ -19,9 +19,9 @@
 |-----|-------|------------------------|------------|
 |1||||
 |1||||
-|2|Hernández Yesimar|Registro de Usuario y login||
-|2|Pinto Jorge|Registro de Usuario y login||
-|2|Quiñones Laura|Registro de Usuario y login||
+|2|Hernández Yesimar|1 y 2 (FrontOffice)||
+|2|Pinto Jorge|1 y 2 (FrontOffice)||
+|2|Quiñones Laura|1 y 2 (FrontOffice)||
 |3||||
 |3||||
 |3||||
