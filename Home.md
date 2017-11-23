@@ -33,7 +33,7 @@
 |5||||
 |6|Jessica Elberg|Modulo 4|Agregar Peso, Agregar Medida, Consultar progreso del peso|
 |6|Leonardo Azocar|Modulo 4|Modificar Peso, Modificar Medidas, Agregar Comentarios|
-|6|Mario Ali|Modulo 4||
+|6|Mario Ali|Modulo 4|Consultar Progreso de Medidas, Consultar Progreso de Rutinas, Consultar Comentarios, Compartir Progreso|
 |7|Daniel Goncalves|1 (BackOffice)||
 |7|Luis Liguori|1 (BackOffice)||
 |7|Enrique Vilagut|1 (BackOffice)||
