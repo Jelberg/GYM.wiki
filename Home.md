@@ -28,9 +28,9 @@
 |4||||
 |4||||
 |4||||
-|5||||
-|5||||
-|5||||
+|5|Marvian Montoya| BO2||
+|5|Gilbert Gomez|BO2||
+|5|Simón Esperanza|BO2|CRUD Instructores|
 |6|Jessica Elberg|Modulo 4|Agregar Peso, Agregar Medida, Consultar progreso del peso|
 |6|Leonardo Azocar|Modulo 4|Modificar Peso, Modificar Medidas, Agregar Comentarios|
 |6|Mario Ali|Modulo 4|Consultar Progreso de Medidas, Consultar Progreso de Rutinas, Consultar Comentarios, Compartir Progreso|
