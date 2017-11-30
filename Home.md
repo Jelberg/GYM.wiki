@@ -21,7 +21,6 @@
 |2|Hernández Yesimar|1 y 2 (FrontOffice)||
 |2|Pinto Jorge|1 y 2 (FrontOffice)||
 |2|Quiñones Laura|1 y 2 (FrontOffice)||
-|3|Retiraron|
 |4|Minerva Morales|FOM05||
 |4||||
 |4||||
