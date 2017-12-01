@@ -22,7 +22,7 @@
 |2|Pinto Jorge|FOM1 y FOM2||
 |2|Quiñones Laura|FOM1 y FOM2||
 |4|Minerva Morales|FOM05||
-|4||||
+|4|Javier Cabrera|FOM05||
 |4||||
 |5|Marvian Montoya| BO2||
 |5|Gilbert Gomez|BO2||
