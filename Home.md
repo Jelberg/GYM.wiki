@@ -23,7 +23,6 @@
 |2|Quiñones Laura|FOM1 y FOM2||
 |4|Minerva Morales|FOM05||
 |4|Javier Cabrera|FOM05||
-|4||||
 |5|Marvian Montoya| BO2||
 |5|Gilbert Gomez|BO2||
 |5|Simón Esperanza|BO2|CRUD Instructores|
