@@ -27,9 +27,9 @@
 |5|Gilbert Gomez|BO2||
 |5|Simón Esperanza|BO2|CRUD Instructores|
 |6|Jessica Elberg|FOM4|Agregar Peso, Agregar Medida, Consultar progreso del peso, Consultar Comentarios,Consultar Progreso de Rutinas|
-|6|Leonardo Azocar|FOM4|Modificar Peso, Modificar Medidas, Agregar Comentarios,Consultar Progreso de Medidas,  Compartir Progreso|
-|7|Daniel Goncalves|BO1||
-|7|Luis Liguori|BO1||
-|7|Enrique Vilagut|BO1||
+|6|Leonardo Azocar|FOM4|Modificar Peso, Modificar Medidas, Agregar Comentarios, Consultar Progreso de Medidas, Compartir Progreso|
+|7|Daniel Goncalves|BO1|Gestión de máquinas y equipos del gimnasio en general|
+|7|Luis Liguori|BO1|Gestión de máquinas y equipos del gimnasio en general|
+|7|Enrique Vilagut|BO1|Gestión de máquinas y equipos del gimnasio en general|
 
 
