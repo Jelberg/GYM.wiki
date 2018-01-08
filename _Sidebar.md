@@ -26,7 +26,8 @@
    + [Diagramas de Casos de Uso](https://github.com/Jelberg/GYM/wiki/diagrama-de-casos-de-uso)
    + [Diagramas de Secuencia](https://github.com/Jelberg/GYM/wiki/diagramas-de-secuencia)
    + [Modelo Entidad-Relación](https://github.com/Jelberg/GYM/wiki/Modelo-Entidad-Relaci%C3%B3n)
-   + [Diagrama de Clases](https://github.com/Jelberg/GYM/wiki/Diagrama-de-Clases)
+   + [Diagrama de Clases - Entrega 2](https://github.com/Jelberg/GYM/wiki/Diagrama-de-Clases)
+   + [Diagrama de Clases - Entrega 3]
 
 ## Documento DAS
 
@@ -44,4 +45,5 @@
    + Usos de las descripciones de la arquitectura  
 
 * Descripciones practicas de la arquitectura
-   + Documentacion de la arquitectura
+   + Diagrama de Modelo
+   + Diagrama de Despliegue
