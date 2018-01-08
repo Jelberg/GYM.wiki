@@ -27,7 +27,7 @@
    + [Diagramas de Secuencia](https://github.com/Jelberg/GYM/wiki/diagramas-de-secuencia)
    + [Modelo Entidad-Relación](https://github.com/Jelberg/GYM/wiki/Modelo-Entidad-Relaci%C3%B3n)
    + [Diagrama de Clases - Entrega 2](https://github.com/Jelberg/GYM/wiki/Diagrama-de-Clases)
-   + [Diagrama de Clases - Entrega 3]
+   + [Diagrama de Clases - Entrega 3]()
 
 ## Documento DAS
 
