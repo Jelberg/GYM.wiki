@@ -26,8 +26,8 @@
 |5|Marvian Montoya| BO2||
 |5|Gilbert Gomez|BO2||
 |5|Simón Esperanza|BO2|CRUD Instructores|
-|6|Jessica Elberg|FOM4|Agregar Peso, Agregar Medida, Consultar progreso del peso, Consultar Comentarios,Consultar Progreso de Rutinas|
-|6|Leonardo Azocar|FOM4|Modificar Peso, Modificar Medidas, Agregar Comentarios, Consultar Progreso de Medidas, Compartir Progreso|
+|6|Jessica Elberg|FOM4|Agregar Peso, Agregar Medida, Consultar progreso del peso, Consultar Comentarios,Consultar Progreso de Rutinas,eliminar peso|
+|6|Leonardo Azocar|FOM4|Modificar Peso, Modificar Medidas, Agregar Comentarios, Consultar Progreso de Medidas, Compartir Progreso, eliminar medida|
 |7|Daniel Goncalves|BO1|Gestión de equipos del gimnasio|
 |7|Luis Liguori|BO1|Gestión de ejercicios del gimnasio|
 |7|Enrique Vilagut|BO1|Gestión de máquinas del gimnasio|
