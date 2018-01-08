@@ -37,8 +37,6 @@
    + Usuarios interesados  
 
 * [Referencias](https://github.com/Jelberg/GYM/wiki/Referencias-DAS)  
-
-* Definicion, acronimos y abreviaturas  
  
 * Framework conceptual
    + Descripcion de la arquitectura de contexto
