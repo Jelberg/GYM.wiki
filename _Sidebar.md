@@ -45,5 +45,5 @@
    + Usos de las descripciones de la arquitectura  
 
 * [Descripciones practicas de la arquitectura](https://github.com/Jelberg/GYM/wiki/Descripcion-Arquitectura)
-   + Diagrama de Modelo
-   + Diagrama de Despliegue
+   + [Diagrama de Modelo](https://ibb.co/gukF96)
+   + [Diagrama de Despliegue](https://ibb.co/e87qbm)
