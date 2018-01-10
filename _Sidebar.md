@@ -1,27 +1,27 @@
 
 ## Documento ERS
 ***
-* Introducción
+* Introducción:
    + [Propósito](https://github.com/Jelberg/GYM/wiki/Proposito)
    + [Ámbito del Sistema](https://github.com/Jelberg/GYM/wiki/%C3%81mbito-del-sistema)
    + [Definiciones, acrónimos y abreviaturas](https://github.com/Jelberg/GYM/wiki/glosario)
    + [Referencias](https://github.com/Jelberg/GYM/wiki/Referencias)
    + [Visión general del documento](https://github.com/Jelberg/GYM/wiki/Visi%C3%B3n-General-del-Documento)
 
-* Descripción general
+* Descripción general:
    + [Perspectiva del producto](https://github.com/Jelberg/GYM/wiki/Perspectiva-del-Producto)
    + [Funciones del producto](https://github.com/Jelberg/GYM/wiki/Funciones-del-producto)
    + [Características de los usuarios](https://github.com/Jelberg/GYM/wiki/Caracter%C3%ADsticas-de-los-usuarios)
    + [Suposiciones y Dependencias](https://github.com/Jelberg/GYM/wiki/Suposiciones-y-Dependencias)
 
 
-* Requerimientos 
+* Requerimientos:
    + [Especificación de estándar para la identificación de requerimientos](https://github.com/Jelberg/GYM/wiki/Estandar-de-los-Requerimientos) 
    + [Requerimientos Funcionales](https://github.com/Jelberg/GYM/wiki/Requerimientos-Funcionales)
    + [Requerimientos no funcionales](https://github.com/Jelberg/GYM/wiki/Requerimiento-no-Funcionales)
 
 
-* Anexos
+* Anexos:
    + [Casos de Uso](https://github.com/Jelberg/GYM/wiki/casos-de-uso)
    + [Diagramas de Casos de Uso](https://github.com/Jelberg/GYM/wiki/diagrama-de-casos-de-uso)
    + [Diagramas de Secuencia](https://github.com/Jelberg/GYM/wiki/diagramas-de-secuencia)
@@ -43,6 +43,6 @@
    + Usos de las descripciones de la arquitectura  
 
 * [Descripciones practicas de la arquitectura](https://github.com/Jelberg/GYM/wiki/Descripcion-Arquitectura)
-* Anexos
+* Anexos:
    + [Diagrama de Modelo](https://ibb.co/gukF96)
    + [Diagrama de Despliegue](https://ibb.co/e87qbm)
