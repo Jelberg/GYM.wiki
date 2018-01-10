@@ -23,8 +23,8 @@
 |2|Quiñones Laura|FOM1 y FOM2||
 |4|Minerva Morales|FOM05||
 |4|Javier Cabrera|FOM05||
-|5|Marvian Montoya| BO2||
-|5|Gilbert Gomez|BO2||
+|5|Marvian Montoya|BO2|CRUD Clases y horarios|
+|5|Gilbert Gomez|BO2|CRUD Entrenadores|
 |5|Simón Esperanza|BO2|CRUD Instructores|
 |6|Jessica Elberg|FOM4|Agregar Peso, Agregar Medida, Consultar progreso del peso, Consultar Comentarios,Consultar Progreso de Rutinas,eliminar peso|
 |6|Leonardo Azocar|FOM4|Modificar Peso, Modificar Medidas, Agregar Comentarios, Consultar Progreso de Medidas, Compartir Progreso, eliminar medida|
