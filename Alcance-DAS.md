@@ -1,0 +1,1 @@
+Este documento pretende explicar los principios arquitectónicos bajo los cuales se llevará a cabo el desarrollo de la aplicación GIMNASIO, entre ellos se encuentran descripciones de la arquitectura en capas, diagramas de modelo y de despliegue.
