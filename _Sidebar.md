@@ -31,7 +31,7 @@
 
 ## Documento DAS
 
-* Introduccion
+* Introduccion:
    + Proposito
    + Alcance
    + Usuarios interesados  
