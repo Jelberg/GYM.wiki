@@ -1,0 +1,1 @@
+Estos son gerente de proyecto, analista de requerimientos, arquitecto de software,director de desarrollo, desarrolladores y testers. 
