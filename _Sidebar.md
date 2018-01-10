@@ -39,7 +39,7 @@
 * [Referencias](https://github.com/Jelberg/GYM/wiki/Referencias-DAS)  
  
 * Framework conceptual
-   + Descripcion de la arquitectura de contexto
+   + Descripcion de la arquitectura()
    + [Usos de las descripciones de la arquitectura](https://github.com/Jelberg/GYM/wiki/Uso-de-la-descripcion-de-la-arquitectura) 
 
 * [Descripciones practicas de la arquitectura](https://github.com/Jelberg/GYM/wiki/Descripcion-Arquitectura)
