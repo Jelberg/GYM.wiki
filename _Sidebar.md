@@ -32,7 +32,7 @@
 ## Documento DAS
 
 * Introduccion:
-   + Proposito
+   + [Proposito](https://github.com/Jelberg/GYM/wiki/Prop%C3%B3sito---descripci%C3%B3n)
    + Alcance
    + Usuarios interesados  
 
