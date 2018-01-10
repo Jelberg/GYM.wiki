@@ -34,7 +34,7 @@
 * Introduccion:
    + [Proposito](https://github.com/Jelberg/GYM/wiki/Prop%C3%B3sito---descripci%C3%B3n)
    + [Alcance](https://github.com/Jelberg/GYM/wiki/Alcance-DAS)
-   + Usuarios interesados  
+   + [Usuarios interesados](https://github.com/Jelberg/GYM/wiki/Usuarios-Interesados-DAS)
 
 * [Referencias](https://github.com/Jelberg/GYM/wiki/Referencias-DAS)  
  
